@@ -1,6 +1,6 @@
-Loan Management & EMI Analysis using SQL
+**Loan Management & EMI Analysis using SQL**
 
-Project Overview
+**Project Overview**
 
 This project focuses on analyzing banking loan data using MySQL to understand loan distribution, customer borrowing patterns, repayment performance, and loan portfolio trends.
 
@@ -22,16 +22,12 @@ Duplicate Customer Records: 0
 
 Database: MySQL
 
-Tools & Technologies
+**Tools & Technologies**:
 
 MySQL
-
 MySQL Workbench
-
 SQL
-
 CSV Dataset
-
 Database Development
 
 The project follows a structured data preparation process:
@@ -94,10 +90,10 @@ Date Functions
 
 Data Cleaning and Validation
 
-Project Objective
+**Project Objective**
 
 The main objective is to strengthen SQL skills and demonstrate the ability to work with real-world-style financial data, perform data analysis, and generate meaningful insights that can support banking business decisions.
 
-Disclaimer
+**Disclaimer**
 
 This is an independent portfolio project using a publicly available LendingClub-style dataset. It is not based on actual internal banking customer records.
