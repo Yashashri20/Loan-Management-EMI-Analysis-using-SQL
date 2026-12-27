@@ -75,25 +75,6 @@ How does borrower income relate to loan amounts?
 
 Which loan categories show higher repayment risk?
 
-**SQL Concepts Used**
-
-SELECT, WHERE, ORDER BY
-
-GROUP BY and HAVING
-
-Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)
-
-CASE Statements
-
-Subqueries
-
-Common Table Expressions (CTEs)
-
-Window Functions
-
-Date Functions
-
-Data Cleaning and Validation
 
 **Project Objective**
 
