@@ -25,12 +25,17 @@ Database: MySQL
 **Tools & Technologies**:
 
 MySQL
+
 MySQL Workbench
+
 SQL
+
 CSV Dataset
+
 Database Development
 
-The project follows a structured data preparation process:
+
+**The project follows a structured data preparation process:**
 
 Created the database and imported the original CSV dataset.
 
@@ -42,7 +47,7 @@ Created the final analysis table (loan_data_final).
 
 Validated records, customer IDs, duplicate records, and date columns.
 
-Business Questions & Analysis
+**Business Questions & Analysis**
 
 The project covers the following banking-related analysis:
 
@@ -70,7 +75,7 @@ How does borrower income relate to loan amounts?
 
 Which loan categories show higher repayment risk?
 
-SQL Concepts Used
+**SQL Concepts Used**
 
 SELECT, WHERE, ORDER BY
 
